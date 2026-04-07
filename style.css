@@ -1,0 +1,21 @@
+.flex-container{
+display: flex;
+flex-wrap: wrap;
+
+}
+
+.flex-item{
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    flex: 33.33;
+    background-color: rgba(255, 136, 0, 0.877);
+}
+
+@media (max-width: 600px){
+    .flex-item{
+        flex: 100%;
+        
+    }
+    
+}
